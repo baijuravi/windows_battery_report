@@ -1,0 +1,1 @@
+powercfg /batteryreport /output "$env:USERPROFILE\Desktop\battery-report.html"; Invoke-Item "$env:USERPROFILE\Desktop\battery-report.html"
